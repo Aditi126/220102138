@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+import './CSS/Home.css'
 
 const createLoggingMiddleware = () => {
   return {
